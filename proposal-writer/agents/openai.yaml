@@ -1,0 +1,4 @@
+interface:
+  display_name: "Proposal Writer"
+  short_description: "Create compelling proposal drafts."
+  default_prompt: "Use $proposal-writer to create a clear, compelling proposal with strong structure, persuasive impact, and the right supporting data."
